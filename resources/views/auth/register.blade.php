@@ -1,0 +1,1 @@
+<form method="POST" action="{{ route('register.store') }}">@csrf<input name="name"><input name="email"><input name="role"><input type="password" name="password"><input type="password" name="password_confirmation"><button>Register</button></form>
